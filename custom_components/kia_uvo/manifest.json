@@ -8,6 +8,6 @@
   "iot_class": "cloud_polling",
   "issue_tracker": "https://github.com/Hyundai-Kia-Connect/kia_uvo/issues",
   "loggers": ["kia_uvo", "hyundai_kia_connect_api"],
-  "requirements": ["hyundai_kia_connect_api[image]==5.5.3"],
-  "version": "4.3.0"
+  "requirements": ["hyundai_kia_connect_api[image] @ https://github.com/zappoo/hyundai_kia_connect_api/archive/9ab9b62286d8cf084b4fd1bcd7b7102bf79074b3.zip"],
+  "version": "4.3.0-zappoo.1"
 }
